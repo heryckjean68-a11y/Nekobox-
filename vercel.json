@@ -1,0 +1,1 @@
+{"rewrites": [{"source": "/(.*)", "destination": "http://node24.lunes.host:3323/$1"}]}
